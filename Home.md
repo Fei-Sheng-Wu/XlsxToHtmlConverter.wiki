@@ -10,4 +10,4 @@ Welcome to the **XlsxToHtmlConverter** wiki!
 
 ## Report Issues
 
-Use [Github Issues](https://github.com/Jet20070731/XlsxToHtmlConverter/issues/) to report issues or you can [send an email](mailto:atoyot.software.company@outlook.com) to me.
+Use [Github Issues](https://github.com/Jet20070731/XlsxToHtmlConverter/issues/) to report issues or you can [send an email](mailto:atoyot.software.inc@outlook.com) to me.
