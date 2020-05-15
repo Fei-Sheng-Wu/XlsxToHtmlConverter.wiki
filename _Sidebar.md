@@ -1,3 +1,7 @@
 #### Other Projects
 
 * [PrintDialogX](https://github.com/Jet20070731/PrintDialogX)
+
+#### Off-site Links
+
+* [Otpos PDF Editor](http://pdf-editor.otpos.com/)
