@@ -1,3 +1,7 @@
+#### Connect Author
+
+✉ [Mail](mailto:atoyot.software.inc@outlook.com)
+
 #### Other Projects
 
 * [PrintDialogX](https://github.com/Jet20070731/PrintDialogX/)
