@@ -1,3 +1,3 @@
 #
 
-Copyright © Jet Wang 2020
+Copyright © Atoyot Software Inc. 2020
