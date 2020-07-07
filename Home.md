@@ -8,13 +8,13 @@ Welcome to the **XlsxToHtmlConverter** wiki!
 
 </div>
 
-## Navigate Menu
+# Navigate Menu
 
 * [Home](https://github.com/Fei-Sheng-Wu/XlsxToHtmlConverter/wiki/Home/)  
 * [How to Use](https://github.com/Fei-Sheng-Wu/XlsxToHtmlConverter/wiki/How-to-Use/)
 * [License](https://github.com/Fei-Sheng-Wu/XlsxToHtmlConverter/wiki/License/)
 
-## Report Issues
+# Report Issues
 
 <div align="center">
 
