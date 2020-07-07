@@ -10,9 +10,9 @@ Welcome to the **XlsxToHtmlConverter** wiki!
 
 ## Navigate Menu
 
-* [Home](https://github.com/Jet20070731/XlsxToHtmlConverter/wiki/Home/)  
-* [How to Use](https://github.com/Jet20070731/XlsxToHtmlConverter/wiki/How-to-Use/)
-* [License](https://github.com/Jet20070731/XlsxToHtmlConverter/wiki/License/)
+* [Home](https://github.com/Fei-Sheng-Wu/XlsxToHtmlConverter/wiki/Home/)  
+* [How to Use](https://github.com/Fei-Sheng-Wu/XlsxToHtmlConverter/wiki/How-to-Use/)
+* [License](https://github.com/Fei-Sheng-Wu/XlsxToHtmlConverter/wiki/License/)
 
 ## Report Issues
 
@@ -20,6 +20,6 @@ Welcome to the **XlsxToHtmlConverter** wiki!
 
 ![Issues](https://img.icons8.com/windows/128/6b6b6b/bug.png)
 
-Use [Github Issues](https://github.com/Jet20070731/XlsxToHtmlConverter/issues/) to report issues or you can [send an email](mailto:atoyot.software.inc@outlook.com) to me.
+Use [Github Issues](https://github.com/Fei-Sheng-Wu/XlsxToHtmlConverter/issues/) to report issues or you can [send an email](mailto:atoyot.software.inc@outlook.com) to me.
 
 </div>
